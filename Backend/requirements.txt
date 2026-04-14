@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+numpy
+scipy
+python-dotenv
+google-generativeai
+openpyxl
+pydantic
+python-multipart
+
